@@ -1,0 +1,251 @@
+# ============================
+# Python
+# ============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# ============================
+# Virtual Environments
+# ============================
+# Virtualenv
+venv/
+ENV/
+env/
+.venv/
+
+# Conda
+.conda/
+conda/
+
+# ============================
+# C++ Build Artifacts
+# ============================
+# Compiled C++ modules
+*.so
+*.pyd
+*.dll
+*.dylib
+
+# Object files
+*.o
+*.obj
+*.ko
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+
+# Compiled Static libraries
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# ============================
+# Database Files
+# ============================
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Database journals and temporary files
+*-journal
+*.db-journal
+*.db-wal
+*.db-shm
+
+# ============================
+# IDE Files
+# ============================
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dictionaries
+.idea/vcs.xml
+.idea/jsLibraryMappings.xml
+.idea/dataSources.ids
+.idea/dataSources.xml
+.idea/dataSources.local.xml
+.idea/sqlDataSources.xml
+.idea/dynamic.xml
+.idea/uiDesigner.xml
+.idea/misc.xml
+
+# Vim
+[._]*.s[a-w][a-z]
+[._]s[a-w][a-z]
+*.un~
+Session.vim
+.netrwhist
+*~
+
+# ============================
+# Environment Variables
+# ============================
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# API Keys and Secrets
+*.key
+*.pem
+*.crt
+*.pub
+*.secret
+secrets.ini
+config.ini
+
+# ============================
+# Operating System Files
+# ============================
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ============================
+# Project Specific
+# ============================
+# Compiled C++ modules (specific to our naming convention)
+_cpp_native*.so
+_cpp_native*.pyd
+
+# SQLite database
+text_analysis.db
+*.db
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+temp/
+
+# Cache
+.cache/
+
+# ============================
+# Documentation
+# ============================
+# Sphinx
+docs/_build/
+docs/source/generated/
+
+# ============================
+# Testing
+# ============================
+# Pytest
+.pytest_cache/
+test_output/
+test_reports/
+
+# ============================
+# Package Managers
+# ============================
+# Poetry
+poetry.lock
+
+# Pipenv
+Pipfile.lock
+
+# ============================
+# Jupyter Notebook
+# ============================
+.ipynb_checkpoints
+*.ipynb
+
+# ============================
+# API Documentation
+# ============================
+# Auto-generated OpenAPI schemas
+openapi.json
+openapi.yaml
